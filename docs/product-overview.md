@@ -1,52 +1,36 @@
-# Product Overview
+# ProofDocket — Product Overview
 
-ChangeLock is designed to reduce Kubernetes delivery risk by making trust decisions visible, enforceable, and reviewable across the software delivery path.
+## Purpose
 
-## Core product themes
+ProofDocket is an evidence and verification infrastructure under development. Its intended purpose is to help a reviewer determine whether available evidence supports a claim about an authorized action and its outcome, rather than merely showing that an event was logged.
 
-### 1. Deployment trust
+## Initial product scope
 
-ChangeLock focuses on whether a workload should be allowed to run:
-- is the image trusted
-- is provenance acceptable
-- is the deployment policy-compliant
-- is the target environment governed correctly
+The immediate priority is a narrowly scoped proof engine with explicit evidence relationships, independent verification, and bounded claims. The goal is not to replace existing identity, policy, logging, or operational security systems.
 
-### 2. Operator governance
+The project aims to address four connected questions:
 
-Security and platform teams need more than simple allow/deny controls.
+1. What authority and policy applied to the action?
+2. Which specific action does the evidence refer to?
+3. What execution outcome is supported by the evidence?
+4. Can a separate reviewer reproduce the verification decision, including its limitations?
 
-ChangeLock adds:
-- exception handling
-- approval workflows
-- audit visibility
-- policy-driven operating boundaries
+These are design objectives, not statements of currently verified implementation behavior.
 
-### 3. Runtime awareness
+## Intended users and application areas
 
-Delivery security does not end at admission.
+- Enterprise compliance and audit teams reviewing consequential workflow decisions.
+- Software delivery teams assessing evidence about approved changes.
+- Teams governing AI-driven business actions and delegated authority.
 
-ChangeLock also focuses on:
-- runtime drift visibility
-- suspicious changes after deployment
-- operator-readable evidence for what changed and why it matters
-
-### 4. Multi-cluster operability
-
-Enterprise environments rarely stop at one Kubernetes cluster.
-
-ChangeLock is designed around:
-- local enforcement where the workload actually runs
-- centralized reporting and governance where it makes sense
-- practical hub-and-spoke coordination rather than a globally synchronous control plane
+These are potential application areas. Integrations, customer deployments, and production readiness are not asserted.
 
 ## Product boundary
 
-ChangeLock is not trying to become:
-- a full SIEM
-- a general secrets manager
-- a managed CA replacement
-- a general-purpose GitOps platform
-- a generic AI chatbot
+ProofDocket is not currently positioned as a Kubernetes control plane, SIEM, endpoint security platform, general-purpose policy enforcement engine, or autonomous remediation system.
 
-It is a focused delivery-security control plane.
+The broader ChangeLock delivery-security and cyber-resilience concept remains a documented reserve direction. See [scope boundary](cross-cluster-model.md).
+
+## Development status
+
+The project is in research, implementation, and validation. Practical mentorship and independent technical review are sought before making stronger claims about implementation correctness or production suitability.

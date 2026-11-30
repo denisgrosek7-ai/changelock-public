@@ -1,181 +1,75 @@
-# ChangeLock Public Overview
+# ProofDocket — Independent Action Evidence Infrastructure
 
-ChangeLock is a Kubernetes delivery-security and runtime-trust control plane.
-It is designed for teams that want policy-driven admission, stronger software-supply-chain trust, runtime visibility, audit-ready evidence, and bounded operational response without turning every release into a manual security project.
+**Prove the action, not just record it.**
 
-This public repository is intentionally **docs-only**.
-It exists so buyers, partners, and technical reviewers can understand the product, review its operating model, and evaluate scope without exposing private implementation code.
+ProofDocket is an independent evidence and verification infrastructure in active research and development. It is designed to help enterprises establish independently verifiable relationships between authorization, applicable policy, a specific action, and its recorded outcome.
 
-## Why ChangeLock exists
+The initial focus is a narrowly scoped proof and verification engine. Enterprise compliance workflows, software delivery pipelines, and AI-driven business actions are intended application areas, not claims of currently available integrations.
 
-Modern delivery paths usually split trust across disconnected systems:
+## Why ProofDocket exists
 
-- CI signs something
-- admission checks something else
-- runtime notices drift later
-- audit and incident teams reconstruct the story manually
+A conventional audit record can tell a reviewer that an event was recorded. That alone does not establish that the action was authorized under the applicable policy, that the record refers to the same action, or that the claimed outcome is supported by sufficient evidence.
 
-ChangeLock is built to connect those layers into one operator-visible security model so teams can:
+ProofDocket aims to make these relationships explicit, verifiable, and reviewable, while preserving uncertainty when evidence is missing or inconsistent.
 
-- decide whether a workload should be allowed to run
-- explain why a workload was allowed, denied, quarantined, or replayed
-- preserve evidence and lineage for audit, incident response, and handoff
-- apply bounded runtime controls without collapsing into opaque automation
+## Design objectives
 
-## What ChangeLock covers
+- Bind authorization, policy context, action identity, and outcome to reviewable evidence.
+- Support tamper-evident evidence and independent verification within clearly defined trust boundaries.
+- Make verification reproducible through audit replay where supported by the evidence.
+- Distinguish verified claims from incomplete, unsupported, or contradictory claims.
+- Keep the core proof engine separate from application-specific integrations and broader operational controls.
 
-At a program level, ChangeLock covers:
+These are design objectives, not independently established security guarantees.
 
-- artifact trust, provenance, and admission-time enforcement
-- operator governance, approvals, and exception control
-- runtime drift and integrity-aware monitoring
-- audit evidence, reporting, and portable handoff
-- topology, blast-radius, and forensic reconstruction
-- federated proof reuse across clusters or organizations
-- controlled validation and bounded runtime hardening
+## Founder and development approach
 
-## Capability map
+ProofDocket is the original concept of its founder, Denis Grosek. He is a non-technical founder without a professional programming background. The technical architecture, research materials, and codebase developed to date have been produced with AI-assisted tools, including ChatGPT and OpenAI Codex, under his direction.
 
-### 1. Trust enforcement
+The project's immediate priority is practical mentorship and independent engineering review. We are looking for an experienced engineer who can assess the existing work, identify weaknesses, help with build and test processes, and guide the development of a reliable implementation.
 
-- signature and provenance-aware decisioning
-- explicit policy evaluation
-- environment-aware admission controls
-- digest and signer-oriented trust boundaries
+## Current status
 
-### 2. Governance and operator control
+**In development — not production-ready.**
 
-- exception and break-glass workflows
-- approval paths
-- role and scope boundaries
-- operator-readable audit history
+- Research, design, implementation, and validation work are ongoing.
+- End-to-end correctness and production readiness have not been established.
+- Independent human technical review is being sought.
+- Documentation, proposed controls, and AI-generated tests do not by themselves establish successful execution or security guarantees.
 
-### 3. Runtime assurance
+No external funding, operational deployment, customer adoption, or independent certification is claimed here.
 
-- runtime drift visibility
-- integrity-oriented runtime signals
-- bounded containment and recovery paths
-- evidence-linked operational response
+## Technical mentorship and collaboration
 
-### 4. Evidence, reporting, and handoff
+We welcome experienced systems engineers, security engineers, database specialists, and verification engineers interested in technical mentorship or a controlled review of the existing implementation.
 
-- durable auditability
-- trust-sensitive reporting
-- portable evidence bundles
-- third-party-verifiable handoff artifacts
+Experience with systems programming, transactional integrity, reproducible builds and tests, security architecture, or cryptographic evidence is particularly relevant. Practical mentorship is a higher priority at this stage than financial funding.
 
-### 5. Intelligence and advanced operations
+Please contact the repository owner through GitHub to discuss potential collaboration. Do not post confidential information, credentials, private code, or security-sensitive implementation details in public issues.
 
-- topology and blast-radius context
-- replay and time-travel forensics
-- federation and proof reuse
-- validation harnesses and closed-loop hardening
+Any private review access would be separately agreed, scoped, and controlled. This invitation is not an offer of equity, employment, payment, or unrestricted source access.
 
-## Program map
+## Public documentation
 
-The ChangeLock program has evolved in layers. These phase labels are useful as a public map of product breadth.
+- [Product overview](docs/product-overview.md)
+- [Conceptual architecture](docs/architecture.md)
+- [Security and evidence model](docs/security-model.md)
+- [Development and deployment readiness](docs/deployment-modes.md)
+- [Historical ChangeLock vision and scope boundary](docs/cross-cluster-model.md)
+- [Technical review and mentorship guide](docs/evaluation-guide.md)
 
-1. **Phase 1: Policy Decision Foundation**
-   - deterministic policy evaluation for trusted delivery decisions
+## Relationship to ChangeLock
 
-2. **Phase 2: Artifact Verification**
-   - signature, provenance, and verified-artifact trust inputs
+ChangeLock is the earlier, broader delivery-security and runtime-trust vision from which this project evolved. Kubernetes security, multi-cluster operations, runtime containment, and wider cyber resilience remain a documented reserve direction, not the current ProofDocket development scope or a claim of delivered capabilities.
 
-3. **Phase 3: Admission Enforcement**
-   - Kubernetes admission-time policy and trust gating
-
-4. **Phase 4: Runtime Drift Detection**
-   - approved-versus-observed workload comparison and runtime change visibility
-
-5. **Phase 5: Evidence Plane and Dashboard**
-   - persistent auditability, reporting, and operator-facing visibility
-
-6. **Phase 6: Operational Trust Baseline**
-   - observability, exception governance, and stronger evidence correlation
-
-7. **Phase 7: Enterprise Governance and Operations**
-   - identity, approvals, analytics, vulnerability operations, and production packaging
-
-8. **Phase 8: Advanced Trust Operations**
-   - preflight workflows, multi-cluster coordination, evidence signing, runtime self-healing, scorecards, and later operational overlays
-
-9. **Phase 9: Open-Source Trust Network Expansion**
-   - `9 / Val 0` OSS signal contract discipline
-   - bounded trust marking semantics and maintainer identity lifecycle
-   - registry freshness and unsupported-state discipline
-   - shared VEX and triage review discipline
-   - source-weighted propagation discipline and local applicability boundaries
-   - no-overclaim and no-global-truth guardrails for OSS trust signals
-
-## Public docs
-
-- [Product Overview](docs/product-overview.md)
-- [Architecture](docs/architecture.md)
-- [Security Model](docs/security-model.md)
-- [Deployment Modes](docs/deployment-modes.md)
-- [Cross-Cluster Model](docs/cross-cluster-model.md)
-- [Evaluation Guide](docs/evaluation-guide.md)
-
-## Who this public repo is for
-
-This repository is intended for:
-
-- buyers and technical evaluators
-- platform engineering leadership
-- security and compliance reviewers
-- partner and solution-architecture stakeholders
-
-It is not intended to be:
-
-- the full implementation repository
-- a self-hosted release artifact repository
-- a substitute for controlled source-level due diligence
+The existing repository name is retained for continuity. Earlier public documentation remains in Git history. The immediate focus is the narrow proof engine; external deadlines or mentorship do not justify weakening verification requirements.
 
 ## Public / private boundary
 
-This public repository is the shareable, docs-first layer.
+This repository is documentation-only. It does not distribute private implementation code, internal test harnesses, detailed proof mechanisms, private deployment packaging, or controlled verification evidence.
 
-It intentionally does **not** include:
-
-- backend source code
-- UI source code
-- private deployment packaging
-- internal scripts and test harnesses
-- private runtime hardening details
-- controlled implementation evidence
-
-The private implementation repository remains the source of:
-
-- application code
-- operator and control-plane implementation
-- deployment packaging and internal test surfaces
-- deeper source-level and operational review material
-
-## Evaluation notes
-
-This public repo is useful for:
-
-- product positioning review
-- architecture review
-- operating-model review
-- deployment-shape conversations
-- partner orientation
-
-Detailed implementation review, source-level due diligence, and operational evidence review still require controlled access to the private repository or a structured technical review.
-
-## Practical boundary
-
-ChangeLock is designed to improve delivery and runtime trust posture.
-It is not positioned as:
-
-- a full SIEM
-- a general secrets manager
-- a managed CA replacement
-- a general-purpose GitOps platform
-- an unconstrained autonomous security engine
-
-Its value is in explainable enforcement, operator-visible evidence, and bounded control loops.
+The public descriptions are intended to communicate the concept and invite qualified review, not to establish implementation correctness.
 
 ## License
 
-This public documentation repository uses the MIT license. See [LICENSE](LICENSE).
+The public documentation in this repository is provided under the [MIT license](LICENSE). This does not itself grant access to, or establish licensing terms for, the separate private implementation.

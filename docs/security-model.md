@@ -1,57 +1,24 @@
-# Security Model
+# ProofDocket — Security and Evidence Model
 
-ChangeLock is built around explicit security boundaries rather than hidden automation.
+ProofDocket is intended to support bounded, independently reviewable evidence claims. Its security properties have not yet been independently established. This document describes the principles guiding development.
 
-## Primary threat areas
+## Design principles
 
-- unauthorized code or configuration reaching production
-- compromised CI or signing paths
-- untrusted images or mutable tag substitution
-- runtime drift after an approved deployment
-- over-broad exception handling
-- weak cluster-to-cluster trust assumptions
+- **Explicit authority:** authorization and applicable policy must be distinguishable from execution and its outcome.
+- **Evidence binding:** claims about an action should be linked to the corresponding evidence rather than inferred from unrelated records.
+- **Integrity and provenance:** evidence should be tamper-evident within defined assumptions. Integrity alone does not establish completeness, truth, or correct execution.
+- **Uncertainty preservation:** missing, inconsistent, or unsupported evidence must not be represented as verified success.
+- **Independent review:** where evidence permits, a separate reviewer should be able to reproduce the verification decision and inspect its limitations.
+- **Bounded scope:** verification results apply only to the claim, evidence, and trust boundaries actually evaluated.
 
-## Core control themes
+## Validation discipline
 
-### Supply-chain trust
+Documentation, source inspection, proposed controls, and executed tests are distinct categories. None is a substitute for the others.
 
-The platform is designed to work with:
-- image signatures
-- provenance evidence
-- digest-based identity
-- audit-friendly verification outcomes
+A successful result requires evidence supporting the specific claim under review. A missing test, unresolved dependency, or incomplete evidence record cannot be promoted to a pass or a closed verification gate.
 
-### Policy enforcement
+## Limits
 
-ChangeLock focuses on:
-- explicit allow/deny decisions
-- policy-driven checks
-- clear operator reasoning
-- safe failure behavior where trust is required
+ProofDocket is not a replacement for identity governance, access control, secure development, infrastructure security, or incident response. Cryptographic techniques cannot establish the truth of an untrusted input merely by protecting its bytes.
 
-### Governance and access boundaries
-
-The operating model separates:
-- human roles
-- machine identities
-- tenant scope
-- cluster scope
-
-That separation reduces the chance that one token, tenant, or cluster can silently act beyond its intended boundary.
-
-### Evidence and auditability
-
-A key product goal is not only enforcing decisions, but also preserving the evidence behind them:
-- why something was denied
-- why an exception was granted
-- what changed at runtime
-- what trust signals were present at the time
-
-## Practical boundary
-
-ChangeLock improves delivery security posture, but it is not a complete replacement for:
-- secure SDLC practices
-- identity governance
-- secrets management
-- cluster hardening
-- incident response discipline
+Private threat analysis, implementation details, and test materials are reserved for controlled technical review. Production security and compliance certification are not claimed.

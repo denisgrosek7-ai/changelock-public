@@ -1,40 +1,17 @@
-# Cross-Cluster Model
+# Historical ChangeLock Vision — Scope Boundary
 
-ChangeLock is designed for multi-cluster use without centralizing every admission decision.
+This page preserves the distinction between the earlier ChangeLock concept and the current ProofDocket development focus.
 
-## Model
+## Earlier vision (documented reserve)
 
-### Hub
+ChangeLock was conceived as a broader delivery-security and runtime-trust control plane, particularly for Kubernetes environments. Its conceptual scope included artifact and admission trust, operator governance, runtime drift visibility, multi-cluster coordination, portable evidence, and bounded operational response.
 
-The hub is the primary governance and reporting authority:
-- central approvals
-- central reporting
-- central visibility
+The earlier hub-and-spoke design envisaged local decisions with centralized governance and reporting.
 
-### Spokes
+These ideas are historical and remain a possible reserve direction. They are not current ProofDocket requirements, release commitments, or claims of implemented and validated capabilities. Earlier public descriptions remain available in the repository's Git history.
 
-Each spoke cluster keeps enforcement local:
-- local policy enforcement
-- local deployment decision path
-- local use of currently valid approved state
+## Current focus
 
-## Why this model
+ProofDocket prioritizes a narrowly scoped, independent action-evidence and verification engine. Potential uses include enterprise workflow evidence, software delivery, and AI-driven actions.
 
-This shape avoids turning every deployment into a dependency on a remote control plane.
-
-The design intent is:
-- local decisions stay local
-- central governance stays central
-- outage behavior remains understandable
-
-## Key principles
-
-- GitOps-style policy rollout remains the declarative source of truth
-- approved exception state can be synchronized safely
-- machine identity must be explicit
-- cluster identity must not be client-asserted only
-- stale state must never be mistaken for healthy approval
-
-## Operational outcome
-
-The result is a coordinated enterprise security plane that still respects the operational reality of multiple clusters.
+The broader cyber-resilience vision is not being added to the current core development scope. Any later expansion would require a separate decision and technical assessment.

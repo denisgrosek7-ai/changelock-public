@@ -1,58 +1,22 @@
-# Deployment Modes
+# ProofDocket — Development and Deployment Readiness
 
-ChangeLock supports more than one operating posture.
+## Current posture
 
-## 1. Demo / evaluation
+ProofDocket is in development. A publicly available, production-ready service or independently validated end-to-end deployment has not been established.
 
-Use this mode when the goal is:
-- product walkthroughs
-- buyer evaluation
-- internal demos
-- early technical review
+This public repository contains documentation only. It is not an installation package, live product, or operational security service.
 
-Characteristics:
-- simpler setup
-- lower-friction demo assumptions
-- not intended as a production security posture
+## Intended development progression
 
-## 2. Standard production single-cluster
+1. **Controlled development and research:** review the existing implementation, establish build inputs and dependencies, and identify evidence gaps.
+2. **Reproducible evaluation:** demonstrate narrowly scoped behavior using controlled fixtures, recorded test execution, and explicit verification results.
+3. **Independent technical review:** evaluate implementation correctness, trust assumptions, failure behavior, and reproducibility.
+4. **Deployment assessment:** consider suitable integration and operational arrangements only after the relevant core behavior and security requirements have been validated.
 
-Use this mode when a team wants ChangeLock as a real deployment-security layer for one Kubernetes environment.
+These are review stages, not statements of milestones already completed or authorization to execute restricted tests.
 
-Characteristics:
-- stronger auth and access controls
-- production database and operational practices
-- real trust and policy enforcement
-- operator-owned deployment configuration
+## Release boundary
 
-## 3. Production hub mode
+No demonstration, development artifact, or AI-generated result should be treated as a production security guarantee. External program deadlines do not justify bypassing verification controls.
 
-Use this mode when ChangeLock acts as the primary governance and reporting authority across clusters.
-
-Characteristics:
-- central approvals and reporting
-- machine-authenticated cluster interactions
-- authoritative view of approved exceptions and operational status
-
-## 4. Production spoke mode
-
-Use this mode when a cluster enforces locally while consuming approved authority signals from a central hub.
-
-Characteristics:
-- local enforcement
-- pull-based sync of approved exception state
-- cluster identity and scoped trust
-- deterministic behavior during hub outages
-
-## 5. Higher-trust evidence mode
-
-More advanced deployments may enable stronger evidence and verification behavior.
-
-Characteristics:
-- trust-sensitive evidence correlation
-- explicit verification states
-- stronger forensic value for approvals, sync snapshots, and deployment trust decisions
-
-## Guiding principle
-
-ChangeLock is designed so that demo convenience does not need to become a production default.
+Kubernetes single-cluster, hub-and-spoke, and advanced runtime deployments belong to the earlier ChangeLock reserve vision, not to the current delivery commitment. See [scope boundary](cross-cluster-model.md).
