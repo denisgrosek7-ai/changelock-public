@@ -62,6 +62,8 @@ Any private review access would be separately agreed, scoped, and controlled. Th
 
 ChangeLock is the earlier, broader delivery-security and runtime-trust vision from which this project evolved. Kubernetes security, multi-cluster operations, runtime containment, and wider cyber resilience remain a documented reserve direction, not the current ProofDocket development scope or a claim of delivered capabilities.
 
+The earlier ChangeLock roadmap included Phase 9: Open-Source Trust Network Expansion (OSTN). This remains part of the documented historical and reserve direction, not a current ProofDocket requirement or a claim of completed capability.
+
 The existing repository name is retained for continuity. Earlier public documentation remains in Git history. The immediate focus is the narrow proof engine; external deadlines or mentorship do not justify weakening verification requirements.
 
 ## Public / private boundary
