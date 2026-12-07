@@ -1,21 +1,14 @@
-MIT License
+ProofDocket — Public Documentation Rights Notice
 
-Copyright (c) 2026 Denis Grosek
+Copyright (c) 2026 Denis Grosek, to the extent of rights held.
+All rights reserved in project-owned material, except as expressly stated below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This notice applies prospectively to this revision and subsequent revisions of the project documentation, unless a specific file or a separate written licence states otherwise. This repository does not offer a new blanket MIT or other open-source licence for project-owned material.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Public access is provided for information and technical discussion. Viewing and forking through GitHub remain permitted as provided by GitHub's Terms of Service. Nothing in this notice restricts rights granted by applicable law. Any additional permission to reproduce, adapt, distribute or commercially exploit protected project material must be obtained from the relevant rights holder unless already permitted by law or an applicable licence.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Previously validly granted rights, including rights under the MIT licence for material previously made available under that licence, are not withdrawn or restricted by this notice. The prior MIT notice is preserved in LICENSES/legacy-MIT.txt and in the repository history. Its inclusion here records historical licensing and does not constitute a new blanket licence for later material.
+
+Third-party material remains subject to its applicable licences and notices. This notice does not claim rights in material that is not legally protected or rights that belong to others.
+
+This public repository is documentation-only. No access to or licence for the separate private implementation is granted by this notice. For additional permission or controlled technical evaluation, contact the repository owner.

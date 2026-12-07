@@ -72,4 +72,6 @@ The public descriptions are intended to communicate the concept and invite quali
 
 ## License
 
-The public documentation in this repository is provided under the [MIT license](LICENSE). This does not itself grant access to, or establish licensing terms for, the separate private implementation.
+Project-owned documentation is subject to the [project rights notice](LICENSE): all rights reserved to the extent of rights held, except for applicable legal rights, GitHub platform permissions, specific licences and previously validly granted rights. No new blanket MIT licence is offered for this revision or later project-owned documentation.
+
+The [historical MIT notice](LICENSES/legacy-MIT.txt) is retained for material previously licensed under those terms; existing valid grants and third-party licences remain unaffected. Public documentation does not grant access to or a licence for the separate private implementation. Additional permissions and controlled technical review are agreed separately in writing.
