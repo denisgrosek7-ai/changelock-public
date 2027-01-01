@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="286" viewBox="0 0 1080 286" role="img" aria-labelledby="title description">
+  <title id="title">Which version reached Studio Bor?</title>
+  <desc id="description">Fictional contract CT-417. At 09:00 UTC Legal approved version 3, PDF-73. At 09:03 the agent requested version 2, PDF-62. At 09:05 the mailbox received version 2, PDF-62.</desc>
+  <rect width="1080" height="286" rx="18" fill="#102738"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="#e1edf6" font-size="21" font-weight="bold" letter-spacing="1.5">
+      <text x="40" y="46">CONTRACT CT-417</text>
+      <text x="1040" y="46" text-anchor="end" fill="#aec7d7" font-size="18">SIMULATION · UTC</text>
+    </g>
+    <path d="M40 69H1040" stroke="#3b5567" stroke-width="1.4"/>
+    <path d="M58 123H1020" stroke="#718798" stroke-width="2"/>
+    <path d="M300 123H390" stroke="#ffbf81" stroke-width="3" stroke-dasharray="6 6"/>
+    <g fill="#102738" stroke-width="4">
+      <circle cx="56" cy="123" r="11" stroke="#5fe0c6"/>
+      <path d="M404 109l14 14-14 14-14-14z" stroke="#ffbf81"/>
+      <circle cx="750" cy="123" r="11" stroke="#ffbf81"/>
+    </g>
+    <g fill="#d2e2ed" font-size="21">
+      <text x="41" y="103">09:00</text>
+      <text x="389" y="103">09:03</text>
+      <text x="735" y="103">09:05</text>
+    </g>
+    <g font-size="27" fill="#ffffff" font-weight="bold">
+      <text x="40" y="180">Legal approved</text>
+      <text x="388" y="180">Agent requested</text>
+      <text x="734" y="180">Mailbox received</text>
+    </g>
+    <g font-size="50" font-weight="bold" fill="#ffbf81">
+      <text x="39" y="244" fill="#5fe0c6">V3</text>
+      <text x="387" y="244">V2</text>
+      <text x="733" y="244">V2</text>
+    </g>
+    <g font-size="25" fill="#c6d9e7" font-family="Consolas, 'Liberation Mono', monospace">
+      <text x="130" y="241">PDF-73</text>
+      <text x="478" y="241">PDF-62</text>
+      <text x="824" y="241">PDF-62</text>
+    </g>
+  </g>
+</svg>

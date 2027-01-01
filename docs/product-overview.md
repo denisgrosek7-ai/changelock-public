@@ -1,10 +1,21 @@
-# What ProofDocket is for
+# Choose a case
 
-Operations teams sometimes need to investigate an action after an AI agent reports success. A refund may have the approved amount but refer to the wrong payment. A contract may have reached the right person in the wrong version.
+Start with the question your team would have to answer after an agent reports success. Open the [interactive examples](https://proofdocket.com/#example) and choose a case. All records are fictional.
 
-The [interactive examples](https://proofdocket.com/) illustrate how a reviewer could spot a mismatch or identify a missing record before deciding what to do next.
+| Case | Question for the reviewer | What to compare |
+| --- | --- | --- |
+| [Contracts](architecture.md#contract-ct-417) | Which version reached the mailbox? | Approved attachment, dispatch request and mailbox record |
+| Software releases | Did the deployed version match the approved release? | Approved version and deployment history |
+| Access rights | Who could still edit after a change? | Approved permission and effective access |
+| Credit limits | Did the change stay within the approved limit? | Authorised limit and recorded change |
+| [Refund](architecture.md#refund-na-631) | Did the refund apply to the approved payment? | Payment reference, provider record and evidence of credit |
 
-- [How to read an example](architecture.md)
-- [Limits of the evidence](security-model.md)
-- [Development status](deployment-modes.md)
-- [Give feedback](evaluation-guide.md)
+The website illustrates five scenarios. [ProofDocket Contracts](contracts.md) is the first module under development. The website examples run separately from the module.
+
+## Try a second outcome
+
+In **Contracts**, switch from **Wrong version** to **No reply**. Which claim can you still support if the mailbox record is missing?
+
+In **Refund**, compare **Settlement** with **Final credit**. Which record would let you tell a customer that the funds reached them?
+
+[Read the two worked examples](architecture.md) · [Development status](deployment-modes.md) · [Back to ProofDocket](../README.md)

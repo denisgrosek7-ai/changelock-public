@@ -2,17 +2,37 @@
 
 **Your AI reports success. Do the records agree?**
 
-ProofDocket is in development. It aims to help teams check whether an AI agent’s action matched the approval and what the receiving system can confirm.
+ProofDocket is being built to help teams compare what someone approved, what an AI agent requested and what the receiving system recorded.
 
-For example, a studio approves version 3 of a contract. The agent reports success, but the delivery record shows version 2. A reviewer needs to see where the records disagree. If the delivery record is missing, the outcome remains unconfirmed.
+[Explore the interactive examples](https://proofdocket.com/#example) · [Read the evidence guide](docs/architecture.md) · [Get in touch](https://proofdocket.com/#contact)
 
-[Explore the interactive examples](https://proofdocket.com/) · [Product overview](docs/product-overview.md) · [Development status](docs/deployment-modes.md)
+The public demo uses fictional records and simulated results. No live systems or verification engine are connected. This repository contains documentation only.
 
-The examples use fictional data and simulated results. This repository contains public documentation only.
+## Which contract reached the mailbox?
 
-## Feedback
+[![Contract CT-417. Legal approved V3 at 09:00 UTC. The agent requested V2 at 09:03. The mailbox received V2 at 09:05.](docs/contract-timeline.svg)](https://proofdocket.com/#example)
 
-Have you seen a case where an agent’s report differed from the outcome? [Share a non-confidential example](docs/evaluation-guide.md). Please keep customer records, credentials and internal details out of public discussions.
+The agent reported “Contract sent successfully.” The mailbox confirms delivery of V2. The **first mismatch** appears in the agent’s request, which already names the older attachment.
+
+[Follow the contract records](docs/architecture.md#contract-ct-417) · [Sample contract report (PDF)](https://proofdocket.com/reports/ProofDocket-contract-wrong-version-en.pdf)
+
+[ProofDocket Contracts](docs/contracts.md), our first business module, is in development. Its offline tests show how a reviewer can confirm dispatch while delivery is still uncertain.
+
+## What if the amount is right?
+
+A team approves a **€1,275 refund** on payment `TX-58K`. The billing system replies `SUCCESS`. The provider records €1,275 against `TX-92Q`.
+
+The records show a **different payment**. The agent’s request omits the payment ID, so the reviewer cannot tell who selected it. Whether Studio Svit received the money also remains unconfirmed.
+
+[Explore the refund](https://proofdocket.com/?case=refund&scenario=wrong-payment&lang=en#example) · [Sample refund report (PDF)](https://proofdocket.com/reports/ProofDocket-refund-wrong-payment-en.pdf)
+
+## Review a case
+
+- [Choose a scenario](docs/product-overview.md) across contracts, software releases, access rights, credit limits and refunds.
+- [See what the records establish](docs/security-model.md) when evidence conflicts or goes missing.
+- [Check the development status](docs/deployment-modes.md) before evaluating the project.
+
+Have an example from your field? [Share a fictional version](docs/evaluation-guide.md). Please leave out customer information, credentials and private documents.
 
 ## Documentation rights
 
