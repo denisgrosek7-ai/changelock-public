@@ -10,11 +10,11 @@ Start with the question your team would have to answer after an agent reports su
 | Credit limits | Did the change stay within the approved limit? | Authorised limit and recorded change |
 | [Refund](architecture.md#refund-na-631) | Did the refund apply to the approved payment? | Payment reference, provider record and evidence of credit |
 
-The website illustrates five scenarios. [ProofDocket Contracts](contracts.md) is the first module under development. The website examples run separately from the module.
+The website illustrates five cases with four possible outcomes each. [ProofDocket Contracts](contracts.md) is the first module under development. The website examples run separately from the module.
 
 ## Try a second outcome
 
-In **Contracts**, switch from **Wrong version** to **No reply**. Which claim can you still support if the mailbox record is missing?
+In **Contracts**, compare [Delivered](https://proofdocket.com/?case=contract&scenario=delivered&lang=en#example) with [Accepted](https://proofdocket.com/?case=contract&scenario=accepted&lang=en#example). Both timelines show the outbound server accepting message `M-41` with the approved V3 attachment `PDF-73`. Only **Delivered** includes a mailbox receipt. What can you confirm without it?
 
 In **Refund**, compare **Settlement** with **Final credit**. Which record would let you tell a customer that the funds reached them?
 

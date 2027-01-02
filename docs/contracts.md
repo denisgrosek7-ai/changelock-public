@@ -37,6 +37,8 @@ The project’s Linux test logs record **127 of 127 tests passing** on both Pyth
 - **768 combinations** of evidence conditions. The checks found no false confirmations and no cases where the prototype withheld an expected confirmation.
 - **128 paired comparisons** in which only the dispatch recipient changed. Each pair distinguished the intended recipient from a different one.
 
-These results describe the tested examples only. They do not measure error rates on customer records. Host integration, live evidence sources and production readiness remain unverified. The prototype reviews records and cannot authorise an action or send a contract.
+The team also ran Contracts V4 through the host command-line interface on macOS in an isolated development copy. With synthetic records, the prototype reproduced the expected results for the initial review, the later review and the comparison between them.
+
+These results describe the tested examples only. They do not measure error rates on customer records. Live evidence sources and production integration remain unverified. The prototype reviews records and cannot authorise an action or send a contract.
 
 [Read a worked example](architecture.md#contract-ct-417) · [Discuss a fictional case](https://proofdocket.com/#contact) · [Back to ProofDocket](../README.md)

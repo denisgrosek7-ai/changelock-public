@@ -10,7 +10,9 @@ ProofDocket is in development. This repository contains public documentation onl
 
 ## Contracts V4
 
-[Read the offline test summary](contracts.md) for the first business module. The development team tested it separately on synthetic data. Integration with the host application and independent evidence from a live delivery provider remain unverified.
+The development team tested Contracts V4 through the host command-line interface on macOS in an isolated development copy using synthetic records. Live provider evidence and production integration remain unverified.
+
+[Read the V4 test results](contracts.md#what-the-v4-tests-covered)
 
 ## Scope of the demo
 

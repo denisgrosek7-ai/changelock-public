@@ -20,7 +20,7 @@ The agent reported “Contract sent successfully.” The mailbox confirms delive
 
 ## What if the amount is right?
 
-A team approves a **€1,275 refund** on payment `TX-58K`. The billing system replies `SUCCESS`. The provider records €1,275 against `TX-92Q`.
+A team approves a **€1,275 refund** on payment `TX-58K`. The billing system returns `SUCCESS` for request `ZA-93V` and assigns refund ID `VR-6X8`. The provider records that refund against `TX-92Q` for €1,275.
 
 The records show a **different payment**. The agent’s request omits the payment ID, so the reviewer cannot tell who selected it. Whether Studio Svit received the money also remains unconfirmed.
 

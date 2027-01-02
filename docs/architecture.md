@@ -27,7 +27,7 @@ Studio Svit paid €1,575 for an equipment rental. The rental company keeps €3
 | --- | --- |
 | Approval `OK-73M` | €1,275 against payment `TX-58K` |
 | Agent request `ZA-93V` | €1,275 with a reference to the approval. No payment ID appears in the request. |
-| Billing system | `SUCCESS` |
+| Billing system | Returned `SUCCESS` for request `ZA-93V` and assigned refund ID `VR-6X8` |
 | Provider | Refund `VR-6X8` for €1,275 against payment `TX-92Q` |
 
 **Finding.** The amount agrees. The payment reference conflicts with the approval. The records do not establish where the payment ID was chosen, whether the approved payment settled or whether Studio Svit received credit.
